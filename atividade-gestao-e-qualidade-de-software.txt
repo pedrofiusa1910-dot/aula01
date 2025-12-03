@@ -1,0 +1,47 @@
+Prática – Git e GitHub
+
+Aluno: Pedro Gomes Silva Fiusa Matéria: Gestão e Qualidade de Software
+
+1. O que é Git e por que ele foi criado?
+
+O Git é um sistema de controle de versão distribuído criado por Linus
+Torvalds em 2005, após o término da parceria com o BitKeeper. Ele surgiu
+para garantir versionamento rápido, gratuito e seguro.
+
+2. O que é um sistema de controle de versão e vantagens?
+
+É um software que registra e organiza versões de arquivos. Vantagens:
+histórico, trabalho em equipe, segurança, branches, rastreabilidade,
+organização.
+
+3. Áreas do Git
+
+-   Working Directory: onde arquivos são editados.
+-   Staging Area: arquivos preparados para commit.
+-   Repository: histórico salvo na pasta .git.
+
+4. Conceitos
+
+Repositório, Branch, Merge, Push, Pull, Fork — conforme já descritos na
+atividade.
+
+5. Comandos básicos
+
+git init git add git commit -m git status git log git diff git reset git
+checkout git clone
+
+6. Branch develop
+
+git branch develop git checkout develop
+
+7. Merge e push
+
+git checkout master git merge develop git push
+
+8. Gitignore
+
+.exe .log /node_modules
+
+9. Passo a passo para subir no GitHub
+
+clone, adicionar arquivo, add, commit, push.
